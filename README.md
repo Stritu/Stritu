@@ -81,14 +81,16 @@ También uso data.table, leaflet, plotly, DAX y bslib.
 | **Visualización de juegos y psicología** | Dos pestañas interactivas de Power BI sobre datos de gaming y hábitos | Power BI, DAX | [Ver repo](https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia) |
 | **K/DA — FIRESTARTER** | Landing page responsive sobre el regreso de K/DA, con acordeón de setlist y animaciones accesibles | HTML, CSS, JS | [Demo](https://stritu.github.io/kda/) · [Código](https://github.com/Stritu/kda) |
 
-<!-- Cuadro de proyectos con miniaturas (opcional). Sustituye las URLs por tus capturas:
 <table>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/Stritu/Estudio-de-mortalidad-y-derivados/master/docs/preview.png" width="420" alt="App de mortalidad"></td>
-    <td><img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview.png" width="420" alt="Dashboard Power BI"></td>
+    <td align="center"><a href="https://github.com/Stritu/Estudio-de-mortalidad-y-derivados"><img src="https://raw.githubusercontent.com/Stritu/Estudio-de-mortalidad-y-derivados/master/docs/preview.png" width="400" alt="App de mortalidad"></a></td>
+    <td align="center"><a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia"><img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview.png" width="400" alt="Portada del proyecto de Power BI"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Análisis de defunciones</sub></td>
+    <td align="center"><sub>Visualización de juegos y psicología</sub></td>
   </tr>
 </table>
--->
 
 ## 📈 Mi actividad en GitHub
 
