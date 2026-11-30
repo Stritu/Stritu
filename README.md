@@ -11,6 +11,7 @@
 
 **Analista de datos · R · Shiny · Power BI · visualización y estadística**
 
+[![Web](https://img.shields.io/badge/Web-Portfolio-0B6E69?style=for-the-badge&logo=githubpages&logoColor=white)](https://stritu.github.io)
 [![Email](https://img.shields.io/badge/Email-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvarocorderom@gmail.com)
 [![OSF](https://img.shields.io/badge/OSF-Publicaciones-5A4FCF?style=for-the-badge)](https://osf.io/vnbxk/overview)
 
@@ -101,6 +102,7 @@ escríbeme.
 
 ## ✉️ Contacto
 
+- 🌐 [Portfolio: stritu.github.io](https://stritu.github.io)
 - 📧 alvarocorderom@gmail.com
 - 🧪 [Publicaciones y materiales en OSF](https://osf.io/vnbxk/overview)
 - 💻 [Código y demos en GitHub](https://github.com/Stritu)
