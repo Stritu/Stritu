@@ -125,14 +125,6 @@ espacial y series temporales, dashboards interactivos y presentación de resulta
 
 <br />
 
-## 📈 Actividad en GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Stritu&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=0B6E69&icon_color=0B6E69&text_color=7D8590" alt="Estadísticas de GitHub de Stritu" height="160" />
-</div>
-
-<br />
-
 ## 🔎 Qué busco
 
 > Proyectos de **análisis y visualización de datos** donde poder aplicar estadística,
