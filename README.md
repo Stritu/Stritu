@@ -95,7 +95,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia">
-        <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview-real.png" alt="Dashboard del proyecto de Power BI" width="100%" />
+        <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview-real-full.png" alt="Dashboard del proyecto de Power BI" width="100%" />
       </a>
       <h3>🎮 Visualización de juegos y psicología</h3>
       <p>Dos pestañas interactivas de Power BI sobre datos de <b>gaming y hábitos</b>.</p>
