@@ -76,11 +76,11 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 
 ## 📊 Proyectos destacados
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <a href="https://stritu.shinyapps.io/mortalidad-provincias/">
-        <img src="https://raw.githubusercontent.com/Stritu/Estudio-de-mortalidad-y-derivados/master/docs/preview.png" alt="App de mortalidad" width="100%" />
+        <img src="https://raw.githubusercontent.com/Stritu/Stritu/main/assets/mortalidad-card.png" alt="App de mortalidad" width="100%" />
       </a>
       <h3>🗺️ Análisis de defunciones: España y Europa</h3>
       <p>App Shiny con <b>52 provincias × 13 causas × 5 años</b>: exceso de mortalidad, efectos fijos, PCA y k-means.</p>
@@ -95,7 +95,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia">
-        <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview-real-full.png" alt="Dashboard del proyecto de Power BI" width="100%" />
+        <img src="https://raw.githubusercontent.com/Stritu/Stritu/main/assets/powerbi-card.png" alt="Dashboard del proyecto de Power BI" width="100%" />
       </a>
       <h3>🎮 Visualización de juegos y psicología</h3>
       <p>Dos pestañas interactivas de Power BI sobre datos de <b>gaming y hábitos</b>.</p>
