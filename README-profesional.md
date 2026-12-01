@@ -70,14 +70,47 @@ Landing page responsive sobre el regreso de K/DA, con acordeón de setlist y ani
 
 [▶ Demo](https://stritu.github.io/kda/) · [Código](https://github.com/Stritu/kda)
 
-## Stack
+## 🧰 Stack
 
-| Área | Herramientas |
-| --- | --- |
-| Análisis y programación | R · RStudio · Python · SAS · SPSS · MATLAB |
-| Datos y visualización | Shiny · Power BI · MySQL · Microsoft Office · DAX |
-| Herramientas | Git · GitHub · VS Code · Copilot · Gemini |
-| Idiomas | Español nativo · Inglés B2 |
+<table>
+  <tr>
+    <td width="200"><b>Análisis y programación</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white" alt="RStudio" />
+      <img src="https://img.shields.io/badge/SAS-005290?style=flat-square" alt="SAS" />
+      <img src="https://img.shields.io/badge/SPSS-2E5C8A?style=flat-square" alt="SPSS" />
+      <img src="https://img.shields.io/badge/MATLAB-E16737?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Datos y visualización</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Shiny-276DC3?style=flat-square&logo=r&logoColor=white" alt="Shiny" />
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Microsoft%20Office-D83B2F?style=flat-square" alt="Microsoft Office" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Herramientas</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square" alt="Visual Studio Code" />
+      <img src="https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Idiomas</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Espa%C3%B1ol-Nativo-AA151B?style=flat-square" alt="Español nativo" />
+      <img src="https://img.shields.io/badge/Ingl%C3%A9s-B2-4285F4?style=flat-square" alt="Inglés B2" />
+    </td>
+  </tr>
+</table>
 
 ## Publicaciones y materiales
 
