@@ -15,13 +15,18 @@
 
 ## 👋 Sobre mí
 
-Trabajo con datos **de principio a fin**: limpieza y modelado, estadística, análisis
-espacial y series temporales, dashboards interactivos y presentación de resultados.
+Analista de datos con formación estadística y enfoque práctico. Trabajo con datos de principio a fin: limpieza, modelado, análisis espacial y series temporales, visualización y comunicación de resultados.
 
-- 🔬 **Estadística aplicada** — modelos de efectos fijos, PCA, clustering (k-means), exceso de mortalidad
-- 🗺️ **Datos geográficos** — mapas interactivos con `leaflet`
-- 📊 **Dashboards** — apps en **Shiny** (`bslib`, `plotly`) e informes en **Power BI** (`DAX`)
-- ⚡ **Rendimiento** — manipulación de grandes volúmenes con `data.table`
+Me interesa convertir datos complejos —especialmente datos públicos— en análisis reproducibles y herramientas que se puedan usar para tomar decisiones.
+
+<br />
+
+## 💼 Qué aporto
+
+- **Estadística aplicada:** modelos de efectos fijos, PCA, clustering y análisis de exceso de mortalidad.
+- **Datos geográficos y temporales:** mapas interactivos con `leaflet`, comparaciones territoriales y series temporales.
+- **Dashboards:** apps en **Shiny** (`bslib`, `plotly`) e informes en **Power BI** (`DAX`).
+- **Reproducibilidad:** R, Python, Git/GitHub y documentación para que el análisis se pueda revisar y repetir.
 
 <br />
 
@@ -90,7 +95,7 @@ espacial y series temporales, dashboards interactivos y presentación de resulta
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia">
-        <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview.png" alt="Portada del proyecto de Power BI" width="100%" />
+        <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview-real.png" alt="Dashboard del proyecto de Power BI" width="100%" />
       </a>
       <h3>🎮 Visualización de juegos y psicología</h3>
       <p>Dos pestañas interactivas de Power BI sobre datos de <b>gaming y hábitos</b>.</p>
@@ -103,6 +108,9 @@ espacial y series temporales, dashboards interactivos y presentación de resulta
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <a href="https://stritu.github.io/kda/">
+        <img src="https://stritu.github.io/assets/kda.jpg" alt="Vista previa de la landing de K/DA" width="100%" />
+      </a>
       <h3>🎤 K/DA — FIRESTARTER</h3>
       <p>Landing page responsive sobre el regreso de K/DA, con acordeón de setlist y animaciones accesibles.</p>
       <p>
