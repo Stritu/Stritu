@@ -91,7 +91,7 @@ App Shiny para explorar la mortalidad en **52 provincias**, **13 causas** y **5 
 ### 🎮 Visualización de juegos y psicología
 
 <a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia">
-  <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview-real.png" alt="Dashboard del proyecto de Power BI" width="100%" />
+  <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview-real-full.png" alt="Dashboard del proyecto de Power BI" width="100%" />
 </a>
 
 Dashboard en **Power BI** con dos pestañas interactivas sobre hábitos de juego y variables psicológicas. El objetivo es explorar patrones y comparar perfiles de forma visual.
