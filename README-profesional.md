@@ -32,44 +32,6 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 - **Dashboards:** apps en **Shiny** (`bslib`, `plotly`) e informes en **Power BI** (`DAX`).
 - **Reproducibilidad:** R, Python, Git/GitHub y documentación para que el análisis se pueda revisar y repetir.
 
-## Proyectos destacados
-
-### 🗺️ Análisis de defunciones: España y Europa
-
-<a href="https://stritu.shinyapps.io/mortalidad-provincias/">
-  <img src="https://raw.githubusercontent.com/Stritu/Estudio-de-mortalidad-y-derivados/master/docs/preview.png" alt="Vista previa de la app de mortalidad" width="100%" />
-</a>
-
-App Shiny para explorar la mortalidad en **52 provincias**, **13 causas** y **5 años**. Incluye análisis de exceso de mortalidad, modelos de efectos fijos, PCA y clustering para comparar territorios y detectar patrones.
-
-`R` · `Shiny` · `leaflet` · `data.table`
-
-[▶ Demo en vivo](https://stritu.shinyapps.io/mortalidad-provincias/) · [Código](https://github.com/Stritu/Estudio-de-mortalidad-y-derivados)
-
-### 🎮 Visualización de juegos y psicología
-
-<a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia">
-  <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview.png" alt="Portada del proyecto de Power BI" width="100%" />
-</a>
-
-Dashboard en **Power BI** con dos pestañas interactivas sobre hábitos de juego y variables psicológicas. El objetivo es explorar patrones y comparar perfiles de forma visual.
-
-`Power BI` · `DAX`
-
-[Ver repositorio](https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia)
-
-### 🎤 K/DA — FIRESTARTER
-
-<a href="https://stritu.github.io/kda/">
-  <img src="https://stritu.github.io/assets/kda.jpg" alt="Vista previa de la landing de K/DA" width="100%" />
-</a>
-
-Landing page responsive sobre el regreso de K/DA, con acordeón de setlist y animaciones accesibles. Un proyecto de front-end para cuidar la narrativa visual y la experiencia de usuario.
-
-`HTML` · `CSS` · `JavaScript`
-
-[▶ Demo](https://stritu.github.io/kda/) · [Código](https://github.com/Stritu/kda)
-
 ## 🧰 Stack
 
 <table>
@@ -111,6 +73,44 @@ Landing page responsive sobre el regreso de K/DA, con acordeón de setlist y ani
     </td>
   </tr>
 </table>
+
+## Proyectos destacados
+
+### 🗺️ Análisis de defunciones: España y Europa
+
+<a href="https://stritu.shinyapps.io/mortalidad-provincias/">
+  <img src="https://raw.githubusercontent.com/Stritu/Estudio-de-mortalidad-y-derivados/master/docs/preview.png" alt="Vista previa de la app de mortalidad" width="100%" />
+</a>
+
+App Shiny para explorar la mortalidad en **52 provincias**, **13 causas** y **5 años**. Incluye análisis de exceso de mortalidad, modelos de efectos fijos, PCA y clustering para comparar territorios y detectar patrones.
+
+`R` · `Shiny` · `leaflet` · `data.table`
+
+[▶ Demo en vivo](https://stritu.shinyapps.io/mortalidad-provincias/) · [Código](https://github.com/Stritu/Estudio-de-mortalidad-y-derivados)
+
+### 🎮 Visualización de juegos y psicología
+
+<a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia">
+  <img src="https://raw.githubusercontent.com/Stritu/Visualizacion-de-juegos-y-psicologia/main/docs/preview-real.png" alt="Dashboard del proyecto de Power BI" width="100%" />
+</a>
+
+Dashboard en **Power BI** con dos pestañas interactivas sobre hábitos de juego y variables psicológicas. El objetivo es explorar patrones y comparar perfiles de forma visual.
+
+`Power BI` · `DAX`
+
+[Ver repositorio](https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia)
+
+### 🎤 K/DA — FIRESTARTER
+
+<a href="https://stritu.github.io/kda/">
+  <img src="https://stritu.github.io/assets/kda.jpg" alt="Vista previa de la landing de K/DA" width="100%" />
+</a>
+
+Landing page responsive sobre el regreso de K/DA, con acordeón de setlist y animaciones accesibles. Un proyecto de front-end para cuidar la narrativa visual y la experiencia de usuario.
+
+`HTML` · `CSS` · `JavaScript`
+
+[▶ Demo](https://stritu.github.io/kda/) · [Código](https://github.com/Stritu/kda)
 
 ## Publicaciones y materiales
 
