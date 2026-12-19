@@ -7,8 +7,7 @@
 Transformo datos complejos en análisis claros, visualizaciones útiles y resultados reproducibles.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-stritu.github.io-0B6E69?style=for-the-badge&logo=githubpages&logoColor=white)](https://stritu.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/álvaro-cordero-martínez-36144a34b/
-)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%A1lvaro-cordero-mart%C3%ADnez-36144a34b)
 [![Email](https://img.shields.io/badge/Email-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvarocorderom@gmail.com)
 [![OSF](https://img.shields.io/badge/OSF-Publicaciones-5A4FCF?style=for-the-badge&logo=osf&logoColor=white)](https://osf.io/vnbxk/overview)
 
@@ -63,4 +62,4 @@ Materiales de investigación y publicaciones: [OSF](https://osf.io/vnbxk/overvie
 
 ## Contacto
 
-¿Tienes una oportunidad o un proyecto relacionado con datos? Puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/álvaro-cordero-martínez-36144a34b/) o escribirme a [alvarocorderom@gmail.com](mailto:alvarocorderom@gmail.com).
+¿Tienes una oportunidad o un proyecto relacionado con datos? Puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/%C3%A1lvaro-cordero-mart%C3%ADnez-36144a34b) o escribirme a [alvarocorderom@gmail.com](mailto:alvarocorderom@gmail.com).
