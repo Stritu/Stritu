@@ -109,7 +109,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
   <tr>
     <td colspan="2" valign="top">
       <a href="https://stritu.github.io/kda/">
-        <img src="https://stritu.github.io/assets/kda.jpg" alt="Vista previa de la landing de K/DA" width="100%" />
+        <img src="https://raw.githubusercontent.com/Stritu/kda/master/assets/preview.png" alt="Vista previa de la landing de K/DA" width="100%" />
       </a>
       <h3>🎤 K/DA — FIRESTARTER</h3>
       <p>Landing page responsive sobre el regreso de K/DA, con acordeón de setlist y animaciones accesibles.</p>
