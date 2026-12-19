@@ -136,7 +136,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 ## 🔎 Qué busco
 
 > Proyectos de **análisis y visualización de datos** donde poder aplicar estadística,
-> Datos de salud se para efectuar análisis.
+> datos de salud se para efectuar análisis.
 > **¿Tienes algo en mente? Escríbeme.**
 
 <div align="center">
