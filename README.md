@@ -12,7 +12,7 @@
 
 <br />
 
-## 👋 Sobre mí
+## Sobre mí
 
 Analista de datos con formación estadística y enfoque práctico. Trabajo con datos de principio a fin: limpieza, modelado, análisis espacial y series temporales, visualización y comunicación de resultados.
 
@@ -20,7 +20,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 
 <br />
 
-## 💼 Qué aporto
+## ¿Qué aporto?
 
 - **Estadística aplicada:** modelos de efectos fijos, PCA, clustering y análisis de exceso de mortalidad.
 - **Datos geográficos y temporales:** mapas interactivos con `leaflet`, comparaciones territoriales y series temporales.
@@ -29,7 +29,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 
 <br />
 
-## 🧰 Stack
+## Stack
 
 <table>
   <tr>
@@ -73,7 +73,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 
 <br />
 
-## 📊 Proyectos destacados
+## Proyectos destacados
 
 <table width="100%">
   <tr>
@@ -125,7 +125,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 
 <br />
 
-## 📈 Actividad en GitHub
+## Actividad en GitHub
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Stritu&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=0B6E69&icon_color=0B6E69&text_color=7D8590" alt="Estadísticas de GitHub de Stritu" height="160" />
@@ -136,7 +136,7 @@ Me interesa convertir datos complejos —especialmente datos públicos— en an�
 ## 🔎 Qué busco
 
 > Proyectos de **análisis y visualización de datos** donde poder aplicar estadística,
-> datos geográficos y dashboards que se puedan usar de verdad.
+> Datos de salud se para efectuar análisis.
 > **¿Tienes algo en mente? Escríbeme.**
 
 <div align="center">
